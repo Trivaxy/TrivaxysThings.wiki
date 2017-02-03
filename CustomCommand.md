@@ -15,3 +15,4 @@ Override this and return a string which shows the description of your command, t
 
 ### **public abstract void Action(string[] args)**
 Override this and implement your command's functionality, in other words, this is where you put what your command does.
+args is the array of arguments that the player inputs, e.g `/mycommand ten 4 10`. ten would be args[0], 4 would be args[1] and 10 would be args[2]. Warning: You must take care that if the player inputs something that is used wrongly/would cause an error in your code then it's best if you try..catch it to prevent a crash from occurring. Although most crashes are prevented normally from the CommandsMod itslef.
