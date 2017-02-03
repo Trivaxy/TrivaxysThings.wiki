@@ -1,0 +1,1 @@
+Welcome to my wiki. Here, anything that I make that needs documentation will be documented.
