@@ -1,7 +1,7 @@
 CommandHandler is the class where commands are stored, and contains a method for adding them.
 
 # Fields
-### internal static Dictionary<string, CustomCommand> Commands;
+### internal static Dictionary`<string, CustomCommand>` Commands;
 This is the dictionary that stores all the commands, commands must be added to this dictionary in order for them to function.
 
 #Methods
